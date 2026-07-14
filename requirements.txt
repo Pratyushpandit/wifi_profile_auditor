@@ -1,0 +1,5 @@
+# No third-party runtime dependencies - uses only the Python standard
+# library (tkinter, subprocess, argparse, csv, json).
+#
+# Dev/test dependency:
+pytest>=7.4.0
